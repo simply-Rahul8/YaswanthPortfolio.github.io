@@ -8,10 +8,10 @@ const Navigation = () => {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
   const navItems = [
-    { href: '#about', label: 'SUMMARY & STORY' },
-    { href: '#experience', label: 'EXPERIENCE' },
-    { href: '#projects', label: 'PROJECTS' },
-    { href: '#contact', label: 'CONTACT' },
+    { href: '#about', label: 'Summary & story' },
+    { href: '#experience', label: 'Experience' },
+    { href: '#projects', label: 'Projects' },
+    { href: '#contact', label: 'Contact' },
   ];
 
   return (
@@ -21,7 +21,7 @@ const Navigation = () => {
         {/* Top - Brand */}
         <div>
           <a href="#" className="inline-block mb-2">
-            <span className="text-3xl font-bold tracking-tight heading-display" style={{ color: 'hsl(var(--sidebar-foreground))' }}>
+            <span className="text-3xl heading-display" style={{ color: 'hsl(var(--sidebar-foreground))' }}>
               RY.
             </span>
           </a>
@@ -36,7 +36,7 @@ const Navigation = () => {
             <a
               key={item.href}
               href={item.href}
-              className="nav-link text-sm font-medium tracking-[0.15em] py-2"
+              className="nav-link text-sm py-2"
             >
               {item.label}
             </a>
@@ -52,7 +52,7 @@ const Navigation = () => {
       {/* Mobile Top Bar */}
       <nav className="lg:hidden fixed top-0 w-full z-50 sidebar-nav">
         <div className="flex items-center justify-between px-5 h-16">
-          <a href="#" className="text-xl font-bold heading-display" style={{ color: 'hsl(var(--sidebar-foreground))' }}>
+          <a href="#" className="text-xl heading-display" style={{ color: 'hsl(var(--sidebar-foreground))' }}>
             RY.
           </a>
           <div className="flex items-center gap-2">
@@ -81,7 +81,7 @@ const Navigation = () => {
                   <a
                     key={item.href}
                     href={item.href}
-                    className="nav-link text-sm font-medium tracking-[0.15em] py-3"
+                    className="nav-link text-sm py-3"
                     onClick={() => setIsMobileMenuOpen(false)}
                   >
                     {item.label}

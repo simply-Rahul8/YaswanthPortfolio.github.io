@@ -137,8 +137,8 @@ const ExperienceSection = () => {
                       <div className="flex items-start justify-between gap-3 mb-2">
                         <div className="flex items-center gap-2 flex-wrap">
                           {exp.isCurrent ? (
-                            <Badge className="bg-accent/15 text-accent border-accent/30 hover:bg-accent/20 text-[10px] uppercase tracking-wider">
-                              <span className="w-1.5 h-1.5 rounded-full bg-accent mr-1.5 animate-pulse" />
+                            <Badge className="bg-accent/15 text-accent border-accent/30 hover:bg-accent/20 text-xs">
+                              <span className="w-1.5 h-1.5 rounded-full bg-accent mr-1.5" />
                               Current
                             </Badge>
                           ) : null}
@@ -160,7 +160,7 @@ const ExperienceSection = () => {
                       <ul className="space-y-1.5 mb-3">
                         {exp.achievements.map((achievement, i) => (
                           <li key={i} className="text-xs text-muted-foreground flex items-start gap-2">
-                            <span className="text-primary mt-0.5">▸</span>
+                            <span className="text-muted-foreground mt-0.5">–</span>
                             {achievement}
                           </li>
                         ))}
@@ -270,9 +270,9 @@ const ExperienceSection = () => {
                       href="http://bth.diva-portal.org/smash/record.jsf?pid=diva2:1981297"
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 text-sm font-black text-black bg-accent hover:bg-accent/90 px-3 py-1.5 rounded-md transition-colors"
+                      className="inline-flex items-center gap-1.5 text-sm font-medium text-accent-foreground bg-accent hover:bg-accent/90 px-3 py-1.5 rounded-md transition-colors"
                     >
-                      📄 View Publication on DiVA →
+                      View publication on DiVA →
                     </a>
                   </CardContent>
                 </Card>

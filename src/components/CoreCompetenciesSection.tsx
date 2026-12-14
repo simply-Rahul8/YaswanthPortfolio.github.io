@@ -68,7 +68,7 @@ const CoreCompetenciesSection = () => {
                 className="group p-5 bg-card border rounded-xl hover:border-primary/50 hover:shadow-lg transition-all duration-300"
               >
                 <div className="flex items-start gap-4">
-                  <div className="flex-shrink-0 w-10 h-10 bg-gradient-to-br from-primary/20 to-secondary/20 rounded-lg flex items-center justify-center group-hover:scale-110 transition-transform">
+                  <div className="flex-shrink-0 w-10 h-10 bg-secondary rounded-lg flex items-center justify-center">
                     <Icon className="w-5 h-5 text-primary" />
                   </div>
                   <div>
@@ -90,13 +90,13 @@ const CoreCompetenciesSection = () => {
         >
           <div className="inline-flex flex-wrap justify-center gap-3 p-6 bg-muted/50 rounded-2xl border">
             <span className="text-muted-foreground text-sm">Seeking roles in:</span>
-            <span className="px-4 py-1.5 bg-primary/10 text-primary rounded-full text-sm font-medium">
+            <span className="px-4 py-1.5 border border-border text-foreground rounded-lg text-sm font-medium">
               AI & Automation Developer
             </span>
-            <span className="px-4 py-1.5 bg-secondary/10 text-secondary rounded-full text-sm font-medium">
+            <span className="px-4 py-1.5 border border-border text-foreground rounded-lg text-sm font-medium">
               AI Engineer
             </span>
-            <span className="px-4 py-1.5 bg-accent/10 text-accent rounded-full text-sm font-medium">
+            <span className="px-4 py-1.5 border border-border text-foreground rounded-lg text-sm font-medium">
               GenAI Engineer
             </span>
           </div>
