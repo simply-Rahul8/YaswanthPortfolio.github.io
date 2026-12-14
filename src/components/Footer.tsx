@@ -16,10 +16,10 @@ const Footer = () => {
       <div className="container mx-auto px-6 lg:px-12">
         <div className="flex flex-col md:flex-row items-center justify-between gap-6">
           <div className="flex items-center gap-4">
-            <span className="text-2xl font-bold heading-display text-foreground">RY.</span>
+            <span className="text-2xl heading-display text-foreground">RY.</span>
             <div className="text-sm text-muted-foreground">
               <p>AI & Automation Developer</p>
-              <p>📍 Hyderabad, India</p>
+              <p>Hyderabad, India</p>
             </div>
           </div>
 

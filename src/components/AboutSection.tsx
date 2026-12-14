@@ -142,9 +142,9 @@ const AboutSection = () => {
           {/* Quote/Tagline */}
           <motion.div
             variants={itemVariants}
-            className="text-center p-8 bg-gradient-to-r from-primary/5 via-secondary/5 to-accent/5 rounded-2xl border"
+            className="text-center p-8 bg-card rounded-2xl border"
           >
-            <blockquote className="text-xl md:text-2xl font-medium text-foreground italic">
+            <blockquote className="text-xl md:text-2xl font-medium text-foreground">
               "If you explore my work, you won't just see finished code, you'll see experiments, trade-offs, and learning in progress."
             </blockquote>
             <p className="text-muted-foreground mt-4">That's how I grow as an engineer.</p>

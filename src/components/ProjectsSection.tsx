@@ -99,7 +99,6 @@ const ProjectsSection = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 max-w-7xl mx-auto">
           {projects.map((project, index) => {
             const Icon = project.icon;
-            const categoryColor = getCategoryColor(project.category);
             
             return (
               <motion.div
@@ -112,8 +111,8 @@ const ProjectsSection = () => {
                   <CardContent className="p-5 flex flex-col flex-1">
                     {/* Header */}
                     <div className="flex items-start justify-between mb-3">
-                      <div className={`p-2 rounded-lg bg-${categoryColor}/10`}>
-                        <Icon className={`h-4 w-4 text-${categoryColor}`} />
+                      <div className={`p-2 rounded-lg bg-secondary`}>
+                        <Icon className={`h-4 w-4 text-primary`} />
                       </div>
                       <Badge variant="outline" className="text-xs">
                         {project.category}
@@ -142,7 +141,7 @@ const ProjectsSection = () => {
                     {/* Highlights */}
                     <div className="flex flex-wrap gap-1 mb-3 min-h-[1.5rem]">
                       {project.highlights.slice(0, 2).map((highlight) => (
-                        <Badge key={highlight} className={`text-xs px-2 py-0 bg-${categoryColor}/10 text-${categoryColor} border-0`}>
+                        <Badge key={highlight} className={`text-xs px-2 py-0 bg-secondary text-foreground border-0`}>
                           {highlight}
                         </Badge>
                       ))}

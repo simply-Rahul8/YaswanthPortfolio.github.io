@@ -15,7 +15,7 @@ const ContactSection = () => {
 
   const contactInfo = [
     { icon: Mail, label: 'Email', value: emailAddress, href: emailUrl, external: false },
-    { icon: MapPin, label: 'Location', value: 'Hyderabad, India', href: '#', external: false },
+    { icon: MapPin, label: 'Location', value: 'Hyderabad, India', href: 'https://maps.google.com/?q=Hyderabad,India', external: true },
     { icon: Linkedin, label: 'LinkedIn', value: 'https://linkedin.com/in/yaswanthrahul', href: linkedInUrl, external: true },
     { icon: Github, label: 'GitHub', value: 'https://github.com/simply-Rahul8', href: githubUrl, external: true },
     { icon: Phone, label: 'Phone', value: '+91 7569687249', href: phoneUrl, external: false },
@@ -72,9 +72,9 @@ const ContactSection = () => {
             animate={isInView ? { opacity: 1, y: 0 } : {}}
             transition={{ delay: 0.3, duration: 0.5 }}
           >
-            <Card className="bg-gradient-to-r from-primary/5 via-secondary/5 to-accent/5 border">
+            <Card className="bg-card border">
               <CardContent className="p-8 text-center">
-                <h3 className="text-xl font-semibold mb-3">Ready to Build Something Amazing?</h3>
+                <h3 className="text-xl font-semibold mb-3">Hiring for AI or automation work?</h3>
                 <p className="text-muted-foreground mb-6 text-sm max-w-lg mx-auto">
                   With 1.5+ years in AI development, I build AI agents, RAG systems, and agentic workflows that deliver for clients.
                 </p>
