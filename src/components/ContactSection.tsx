@@ -15,7 +15,7 @@ const ContactSection = () => {
 
   const contactInfo = [
     { icon: Mail, label: 'Email', value: emailAddress, href: emailUrl, external: false },
-    { icon: MapPin, label: 'Location', value: 'Hyderabad, India', href: '#', external: false },
+    { icon: MapPin, label: 'Location', value: 'Hyderabad, India', href: 'https://maps.google.com/?q=Hyderabad,India', external: true },
     { icon: Linkedin, label: 'LinkedIn', value: 'https://linkedin.com/in/yaswanthrahul', href: linkedInUrl, external: true },
     { icon: Github, label: 'GitHub', value: 'https://github.com/simply-Rahul8', href: githubUrl, external: true },
     { icon: Phone, label: 'Phone', value: '+91 7569687249', href: phoneUrl, external: false },

@@ -168,7 +168,7 @@ const ExperienceSection = () => {
 
                       <div className="flex flex-wrap gap-1.5">
                         {exp.technologies.map((tech) => (
-                          <span key={tech} className="text-[10px] font-mono px-2 py-1 rounded border border-primary/30 text-primary bg-primary/5">
+                          <span key={tech} className="text-[10px] font-mono px-2 py-1 rounded border border-border text-muted-foreground">
                             {tech}
                           </span>
                         ))}
@@ -188,8 +188,8 @@ const ExperienceSection = () => {
               transition={{ delay: 0.1, duration: 0.5 }}
               className="flex items-center gap-3 mb-6"
             >
-              <div className="p-2 bg-secondary/10 rounded-lg">
-                <GraduationCap className="h-5 w-5 text-secondary" />
+              <div className="p-2 bg-secondary rounded-lg">
+                <GraduationCap className="h-5 w-5 text-primary" />
               </div>
               <h3 className="text-xl font-semibold">Education</h3>
             </motion.div>
@@ -202,10 +202,10 @@ const ExperienceSection = () => {
                   animate={isInView ? { opacity: 1, y: 0 } : {}}
                   transition={{ delay: 0.3 + index * 0.1, duration: 0.4 }}
                 >
-                  <Card className="hover:border-secondary/50 transition-all duration-300">
+                  <Card className="hover:border-primary/50 transition-all duration-300">
                     <CardContent className="p-5">
                       <h4 className="font-semibold text-foreground mb-1">{edu.degree}</h4>
-                      <p className="text-sm text-secondary font-medium mb-2">{edu.institution}</p>
+                      <p className="text-sm text-muted-foreground mb-2">{edu.institution}</p>
                       
                       <div className="flex items-center gap-4 text-xs text-muted-foreground mb-2">
                         <span className="flex items-center gap-1">
@@ -230,7 +230,7 @@ const ExperienceSection = () => {
               >
                 <Card className="border-l-4 border-l-accent">
                   <CardContent className="p-5">
-                    <Badge variant="outline" className="mb-3 border-accent text-accent">Bachelor's Thesis</Badge>
+                    <Badge variant="outline" className="mb-3 border-primary text-primary">Bachelor's Thesis</Badge>
                     <h4 className="font-semibold text-foreground mb-2">3D Pose Estimation for Fatigue Detection</h4>
                     
                     <p className="text-sm text-muted-foreground mb-3 leading-relaxed">
@@ -241,26 +241,26 @@ const ExperienceSection = () => {
 
                     <div className="space-y-2 mb-4">
                       <div className="flex items-start gap-2 text-xs text-muted-foreground">
-                        <span className="text-accent mt-0.5">•</span>
+                        <span className="text-muted-foreground mt-0.5">–</span>
                         <span>Designed end-to-end pipeline using <span className="text-foreground font-medium">Python, TensorFlow, and OpenMMLab</span></span>
                       </div>
                       <div className="flex items-start gap-2 text-xs text-muted-foreground">
-                        <span className="text-accent mt-0.5">•</span>
-                        <span>Achieved <span className="text-accent font-semibold">93% accuracy</span> in fatigue classification using SemGCN architecture</span>
+                        <span className="text-muted-foreground mt-0.5">–</span>
+                        <span>Achieved <span className="text-primary font-medium">93% accuracy</span> in fatigue classification using SemGCN architecture</span>
                       </div>
                       <div className="flex items-start gap-2 text-xs text-muted-foreground">
-                        <span className="text-accent mt-0.5">•</span>
+                        <span className="text-muted-foreground mt-0.5">–</span>
                         <span>Low-cost alternative to lab-based motion capture systems</span>
                       </div>
                       <div className="flex items-start gap-2 text-xs text-muted-foreground">
-                        <span className="text-accent mt-0.5">•</span>
+                        <span className="text-muted-foreground mt-0.5">–</span>
                         <span>Research that solves real problems and can actually be deployed</span>
                       </div>
                     </div>
 
                     <div className="flex flex-wrap gap-1 mb-4">
                       {['Python', 'TensorFlow', 'MMPose', 'SemGCN', 'OpenMMLab', 'Deep Learning'].map((tech) => (
-                        <span key={tech} className="text-xs bg-accent/10 text-accent px-2 py-0.5 rounded">
+                        <span key={tech} className="text-[10px] font-mono px-2 py-1 rounded border border-border text-muted-foreground">
                           {tech}
                         </span>
                       ))}
@@ -270,7 +270,7 @@ const ExperienceSection = () => {
                       href="http://bth.diva-portal.org/smash/record.jsf?pid=diva2:1981297"
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 text-sm font-medium text-accent-foreground bg-accent hover:bg-accent/90 px-3 py-1.5 rounded-md transition-colors"
+                      className="inline-flex items-center gap-1.5 text-sm font-medium text-primary-foreground bg-primary hover:bg-primary-hover px-3 py-1.5 rounded-md transition-colors"
                     >
                       View publication on DiVA →
                     </a>
