@@ -13,10 +13,10 @@ const ExperienceSection = () => {
       title: 'AI Developer',
       company: 'Tekworks',
       location: 'Hyderabad, India',
-      period: 'Jun 2026 - Present',
+      period: 'Jun 2026 - Nov 2026',
       type: 'Full-time',
-      duration: '',
-      isCurrent: true,
+      duration: '6 months',
+      isCurrent: false,
       achievements: [
         'Shipped 12 pull requests and 11 features across 3 products in the first three months',
         'Learning platform: implemented GraphRAG, a MATH engine, an admin panel, and a Jira integration',
