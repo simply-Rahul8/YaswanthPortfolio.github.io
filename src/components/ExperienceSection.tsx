@@ -79,7 +79,7 @@ const ExperienceSection = () => {
       period: 'Ongoing'
     },
     {
-      degree: 'B.Tech, Computer Science',
+      degree: 'B.Tech, Computer Science (International Exchange Programme with JNTU Kakinada)',
       institution: 'Blekinge Institute of Technology (BTH)',
       location: 'Karlskrona, Sweden',
       period: 'Sep 2024 - Jun 2025'
